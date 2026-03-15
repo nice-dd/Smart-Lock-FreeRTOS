@@ -1,0 +1,57 @@
+# ==========================================
+# Keil MDK 项目 .gitignore 配置
+# 适用于 STM32 + FreeRTOS 智能门禁项目
+# Author: nice_dd
+# Date: 2026-03-15
+# ==========================================
+
+# --- 编译输出目录 ---
+Objects/
+Listings/
+DebugConfig/
+
+# --- 用户特定配置（不共享）---
+*.uvoptx
+*.uvprojx.user
+*.uvguix.*
+*.device          # 或 *.uvprojx.device，根据实际文件名调整
+
+# --- 编译中间文件与二进制 ---
+*.o
+*.obj
+*.d
+*.crf
+*.dep
+*.lnp
+*.map
+*.htm
+*.sct
+*.hex
+*.bin
+*.elf
+*.axf
+*.out
+*.iex
+*.tra
+*.bak
+*.bck
+*~
+*.log             # JLinkLog.txt 已单独列出，此处补充其他日志
+
+# --- J-Link 相关 ---
+JLinkLog.txt
+JLinkSettings.ini
+
+# --- 打包与系统临时文件 ---
+Packs/
+*.zip
+*.rar
+*.7z
+.DS_Store
+Thumbs.db
+
+# --- 其他 IDE 或编辑器缓存（可选）---
+.vscode/
+.idea/
+*.swp
+*.swo
